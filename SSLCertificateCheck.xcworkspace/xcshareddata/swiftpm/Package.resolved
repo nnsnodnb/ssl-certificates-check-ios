@@ -1,5 +1,5 @@
 {
-  "originHash" : "34e32c3f96c3a5d76d6c4c695cd3c18d5a5e0ffd3f5237aca2eb7bd712ecc925",
+  "originHash" : "e39f0a1d825147ec3bb6cc6d4e0c8075a1c7255bc01f33deadc5c33c8131b11f",
   "pins" : [
     {
       "identity" : "abseil-cpp-binary",
@@ -195,8 +195,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-certificates.git",
       "state" : {
-        "revision" : "ac5e08be49ab662815859ef1029b757fa857ae2c",
-        "version" : "1.21.2"
+        "revision" : "64101f4859486cba9480e325a1faeac9343a1300",
+        "version" : "1.22.0"
       }
     },
     {
