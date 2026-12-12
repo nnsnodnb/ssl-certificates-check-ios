@@ -5,7 +5,7 @@
 //  Created by Yuya Oka on 2023/10/27.
 //
 
-import _CryptoExtras
+import CryptoExtras
 import CryptoKit
 import Foundation
 import SwiftASN1
