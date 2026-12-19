@@ -125,6 +125,22 @@ public struct HistoryListReducer: Sendable {
 // MARK: - HistoryListReducer.Destination.State Equatable
 extension HistoryListReducer.Destination.State: Equatable {}
 
+// MARK: - HistoryListReducer.Destination.CaseScope
+public extension HistoryListReducer.Destination.CaseScope {
+  static var _allCaseKeyPaths: [PartialCaseKeyPath<HistoryListReducer.Destination.CaseScope>] {
+    [\.searchResult, \.paywall]
+  }
+
+  var `case`: PartialCaseKeyPath<HistoryListReducer.Destination.CaseScope> {
+    switch self {
+    case .searchResult:
+      \.searchResult
+    case .paywall:
+      \.paywall
+    }
+  }
+}
+
 public struct HistoryListPage: View {
   // MARK: - Properties
   @Bindable public var store: StoreOf<HistoryListReducer>

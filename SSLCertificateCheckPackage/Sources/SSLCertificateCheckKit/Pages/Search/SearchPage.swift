@@ -285,6 +285,24 @@ public struct SearchReducer: Sendable {
 // MARK: - SearchReducer.Path.Destination Equatable
 extension SearchReducer.Destination.State: Equatable {}
 
+// MARK: - SearchReducer.Destination.CaseScope
+public extension SearchReducer.Destination.CaseScope {
+  static var _allCaseKeyPaths: [PartialCaseKeyPath<SearchReducer.Destination.CaseScope>] {
+    [\.searchResult, \.qrCodeScan, \.alert]
+  }
+
+  var `case`: PartialCaseKeyPath<SearchReducer.Destination.CaseScope> {
+    switch self {
+    case .searchResult:
+      \.searchResult
+    case .qrCodeScan:
+      \.qrCodeScan
+    case .alert:
+      \.alert
+    }
+  }
+}
+
 public struct SearchPage: View {
   // MARK: - Properties
   @Bindable public var store: StoreOf<SearchReducer>

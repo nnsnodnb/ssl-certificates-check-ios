@@ -12,8 +12,8 @@ TLS/SSL Certificates check for iOS
 
 ```bash
 $ xcodebuild -version
-Xcode 27.2
-Build version 27B52
+Xcode 27.3
+Build version 27C47
 ```
 
 ### Ruby
