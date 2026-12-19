@@ -67,6 +67,24 @@ public struct RootReducer: Sendable {
   }
 }
 
+// MARK: - RootReducer.Destination.CaseScope
+public extension RootReducer.Destination.CaseScope {
+  static var _allCaseKeyPaths: [PartialCaseKeyPath<RootReducer.Destination.CaseScope>] {
+    [\.checkSubscription, \.consent, \.main]
+  }
+
+  var `case`: PartialCaseKeyPath<RootReducer.Destination.CaseScope> {
+    switch self {
+    case .checkSubscription:
+      \.checkSubscription
+    case .consent:
+      \.consent
+    case .main:
+      \.main
+    }
+  }
+}
+
 @MemberwiseInit(.public)
 public struct RootPage: View {
   // MARK: - Properties

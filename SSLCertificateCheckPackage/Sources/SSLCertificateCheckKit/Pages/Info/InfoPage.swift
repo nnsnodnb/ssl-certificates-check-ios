@@ -276,11 +276,55 @@ public struct InfoReducer: Sendable {
 // MARK: - InfoReducer.DetailDestination.State Equatable
 extension InfoReducer.DetailDestination.State: Equatable {}
 
+// MARK: - InfoReducer.DetailDestination.CaseScope
+public extension InfoReducer.DetailDestination.CaseScope {
+  static var _allCaseKeyPaths: [PartialCaseKeyPath<InfoReducer.DetailDestination.CaseScope>] {
+    [\.licenseList]
+  }
+
+  var `case`: PartialCaseKeyPath<InfoReducer.DetailDestination.CaseScope> {
+    switch self {
+    case .licenseList:
+      \.licenseList
+    }
+  }
+}
+
 // MARK: - InfoReducer.PresentDestination.State Equatable
 extension InfoReducer.PresentDestination.State: Equatable {}
 
+// MARK: - InfoReducer.PresentDestination.CaseScope
+public extension InfoReducer.PresentDestination.CaseScope {
+  static var _allCaseKeyPaths: [PartialCaseKeyPath<InfoReducer.PresentDestination.CaseScope>] {
+    [\.paywall, \.alert]
+  }
+
+  var `case`: PartialCaseKeyPath<InfoReducer.PresentDestination.CaseScope> {
+    switch self {
+    case .paywall:
+      \.paywall
+    case .alert:
+      \.alert
+    }
+  }
+}
+
 // MARK: - InfoReducer.Path.State Equatable
 extension InfoReducer.Path.State: Equatable {}
+
+// MARK: - InfoReducer.Path.CaseScope
+public extension InfoReducer.Path.CaseScope {
+  static var _allCaseKeyPaths: [PartialCaseKeyPath<InfoReducer.Path.CaseScope>] {
+    [\.licenseDetail]
+  }
+
+  var `case`: PartialCaseKeyPath<InfoReducer.Path.CaseScope> {
+    switch self {
+    case .licenseDetail:
+      \.licenseDetail
+    }
+  }
+}
 
 public struct InfoPage: View {
   // MARK: - Properties
