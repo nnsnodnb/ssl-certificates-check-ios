@@ -41,7 +41,7 @@ let package = Package(
     .package(url: "https://github.com/apple/swift-certificates.git", .upToNextMajor(from: "1.22.0")),
     .package(
       url: "https://github.com/pointfreeco/swift-composable-architecture.git",
-      .upToNextMajor(from: "1.26.2"),
+      .upToNextMajor(from: "1.27.0"),
       traits: [
         "ComposableArchitecture2Deprecations",
         // "ComposableArchitecture2DeprecationOverloads",
